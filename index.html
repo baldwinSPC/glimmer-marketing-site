@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#182638">
+  <meta name="description" content="Glimmer is preparing for launch.">
+  <title>Glimmer</title>
+  <link rel="icon" href="./assets/afterglow.svg" type="image/svg+xml">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: #182638; color: #fbf7f1; }
+    main {
+      min-height: 100vh; min-height: 100svh; display: grid; place-items: center;
+      padding: 24px;
+      background:
+        radial-gradient(ellipse 80% 24% at 50% 116%, #b97d7660, transparent),
+        radial-gradient(ellipse 75% 65% at 50% 70%, #2c435a, transparent),
+        #182638;
+    }
+    section { text-align: center; }
+    h1 { display: flex; justify-content: center; align-items: center; gap: clamp(6px,1.4vw,17px); margin: 0; }
+    .mark { width: clamp(55px,10vw,112px); }
+    .wordmark { width: clamp(150px,28vw,316px); max-width: 62vw; }
+    p {
+      color: #c8d4df; font: 400 clamp(.86rem,1.6vw,1.04rem)/1.5 system-ui,sans-serif;
+      margin: clamp(14px,2vw,22px) 0 0; letter-spacing: .045em;
+    }
+  </style>
+</head>
+<body>
+  <main><section aria-labelledby="brand">
+    <h1 id="brand"><img class="mark" src="./assets/afterglow.svg" alt=""><img class="wordmark" src="./assets/glimmer.png" alt="Glimmer"></h1>
+    <p>On the horizon.</p>
+  </section></main>
+</body>
+</html>

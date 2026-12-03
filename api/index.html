@@ -174,7 +174,7 @@
 </div></div>
 
 <footer><div class="wrap">
-  <span>Generated from <span class="mono">api/openapi/glimmer.yaml</span> into <span class="mono">docs/api/openapi.json</span> by <span class="mono">make openapi-docs</span>.</span>
+  <span>OpenAPI 3.0: <a href="openapi.json">openapi.json</a> · <a href="openapi.yaml">openapi.yaml</a></span>
   <span class="mono" id="foot-count"></span>
 </div></footer>
 
@@ -357,7 +357,7 @@ fetch('openapi.json')
   .catch(err=>{
     const m=document.getElementById('main');
     m.className='empty';
-    m.textContent='Could not load openapi.json ('+err.message+'). Serve this directory over HTTP: python3 -m http.server 8899 --directory docs/api';
+    m.textContent='Could not load openapi.json ('+err.message+').';
   });
 </script>
 
